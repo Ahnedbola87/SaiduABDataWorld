@@ -23,14 +23,14 @@ Here are some of the projects I have worked on as part of my data analytics lear
 
 An interactive sales dashboard exploring sales distribution, profitability, and profit margins across different products, customers, channels, warehouses, and locations.
 
-[View Project](./BayLeiners-Sales-Dashboard)
+[View Project](./BayLeiners%20Sales%20Dashboard%20%282017-2019%29)
 
 ### 2. Stationery & Gadgets Store Sales Dashboard
 **Tools:** Power BI, Power Query
 
 An interactive dashboard designed to analyse business performance, including sales, profitability, product performance, supplier contributions, customer activities, shipping costs, and employee distribution.
 
-[View Project](./Stationery-and-Gadgets-Store)
+[View Project](./STATIONARY%20%26%20GADGETS%20STORE%20SALES%20DASHBOARD)
 
 ### 3. Loan Approval Analysis & Prediction
 **Tools:** Power BI, Python, Pandas, Scikit-learn
@@ -49,7 +49,7 @@ I'm particularly interested in applying data analytics to business performance, 
 
 I'm open to learning opportunities, collaborations, and opportunities to apply my data analytics skills to real-world problems.
 
-- **GitHub:** [Explore my repositories](https://github.com/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+- **GitHub:** [Explore my repositories](https://github.com/Ahmedbola87)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ahmed-saidu-68a71925b/)
 
 Thanks for visiting my Data World!
