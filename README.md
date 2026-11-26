@@ -23,21 +23,21 @@ Here are some of the projects I have worked on as part of my data analytics lear
 
 An interactive sales dashboard exploring sales distribution, profitability, and profit margins across different products, customers, channels, warehouses, and locations.
 
-[View Project](./BayLeiners%20Sales%20Dashboard%20%282017-2019%29)
+[View Project](./BayLeiners%20Sales%20Dashboard%20%282017-2019%29/)
 
 ### 2. Stationery & Gadgets Store Sales Dashboard
 **Tools:** Power BI, Power Query
 
 An interactive dashboard designed to analyse business performance, including sales, profitability, product performance, supplier contributions, customer activities, shipping costs, and employee distribution.
 
-[View Project](./STATIONARY%20%26%20GADGETS%20STORE%20SALES%20DASHBOARD)
+[View Project](./STATIONARY%20%26%20GADGETS%20STORE%20SALES%20DASHBOARD/)
 
 ### 3. Loan Approval Analysis & Prediction
 **Tools:** Power BI, Python, Pandas, Scikit-learn
 
 A project combining data analysis and machine learning to explore loan application patterns and build a model for predicting loan application outcomes.
 
-[View Project](./Loan-Approval-Analysis-Prediction)
+[View Project](./Loan-Approval-Analysis-Prediction/)
 
 ## 🎯 What I'm Working Towards
 
